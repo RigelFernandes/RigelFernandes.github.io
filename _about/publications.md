@@ -22,7 +22,7 @@ layout: post
 
 [40] Ighor Ribeiro, Rigel P. Fernandes, and Gabriel de S. Luna, "From Baseline to FLIT-Tracker: an Experimentally Optimized Pipeline for Infrared Multi-UAV Tracking,” in Fourth Latin American Workshop on Information Fusion - LAFusion 2026, November 6TH, Rio de Janeiro, RJ, Brazil, 2026. **Accepted for publication** <button id="copyButton40" onclick="copyToClipboard40()">Copy BibTeX</button>
 
-[39] Bernardo Cicchelli, Cauan M. Batista, Rigel P. Fernandes, Thiago Silva de Souza, and Clayton J. A. Silva, "Low-Cost IoT System for Monitoring Fruit Ripening Conditions,” in 2026 Symposium on the Internet of Things - SIoT 2026, October 13TH - 15TH, Campinas, SP, Brazil, 2026, IEEE. **Accepted for publication** <button id="copyButton39" onclick="copyToClipboard39()">Copy BibTeX</button>
+[39] Bernardo Cicchelli, Cauan M. Batista, Rigel P. Fernandes, Thiago Silva de Souza, and Clayton J. A. Silva, "Low-Cost IoT System for Monitoring Fruit Ripening Conditions,” in 2026 Symposium on the Internet of Things - SIoT 2026, October 13TH - 15TH, Campinas, SP, Brazil, 2026, IEEE. Available: [https://doi.org/10.1109/SIoT73132.2026.11792494](https://doi.org/10.1109/SIoT73132.2026.11792494){:target="_blank"} <button id="copyButton39" onclick="copyToClipboard39()">Copy BibTeX</button>
 
 [38] Leandro Kfuri de Oliveira, Rigel Procópio Fernandes, José Manoel de Seixas, e Allyson Andrade da Silva, "Avaliação de Desempenho e Generalização de Redes Neurais para Classificação Acústica Subaquática no Dataset IARA,” in XXVIII Simpósio de Aplicações Operacionais em Áreas de Defesa - SIGE 2026, São José dos Campos, SP, Brazil, 29 de setembro a 1 de outubro de 2026. Available: [https://www.sige.ita.br/edicoes-anteriores/2026/TRABALHOS/Artigos-com-ISSN/avaliacao-de-desempenho-e-generalizacao-de-redes-neurais-para-classificacao-acustica-subaquatica-no-dataset-iara.pdf](https://www.sige.ita.br/edicoes-anteriores/2026/TRABALHOS/Artigos-com-ISSN/avaliacao-de-desempenho-e-generalizacao-de-redes-neurais-para-classificacao-acustica-subaquatica-no-dataset-iara.pdf){:target="_blank"} <button id="copyButton38" onclick="copyToClipboard38()">Copy BibTeX</button>
 
@@ -215,7 +215,8 @@ function copyToClipboard39() {
   month={13-15 October},
   address={Campinas, SP, Brazil},
   organization={IEEE},
-  note={Accepted for publication}
+  doi={10.1109/SIoT73132.2026.11792494},
+  url={https://doi.org/10.1109/SIoT73132.2026.11792494}
 }`;
 
   navigator.clipboard.writeText(bibtex).then(function() {
