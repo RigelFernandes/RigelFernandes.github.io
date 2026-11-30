@@ -44,9 +44,9 @@ layout: post
 
 [29] Daniel Brandão Lloyd, Thiago Novaes Borsoni, Bernardo de Oliveira Pinto, Rigel P. Fernandes, Talita V. Ribeiro, and Clayton J. A. Silva, "Automatic Fruit and Vegetable Classification Using Deep Learning and Computer Vision: An Approach for Intelligent Weighing Systems," in XLIV Brazilian Symposium on Telecommunications and Signal Processing - SBrT 2026, September 29TH to October 2ND, SALVADOR, BA, Brazil, Sociedade Brasileira de Telecomunicações. Available: [https://doi.org/10.14209/sbrt.2026.1571281644](https://doi.org/10.14209/sbrt.2026.1571281644){:target="_blank"} <button id="copyButton29" onclick="copyToClipboard29()">Copy BibTeX</button>
 
-[28] Nicholas Borges de Vasconcelos, Mel Bozzola, Adam Bleiel, Rigel P. Fernandes, Victor A. Azevedo Costa Santos, and Thiago Souza (2026). Ethical aspects of face recognition systems. In 2nd Latin American Ethics on Artificial Inteligence - LAAI-Ethics 2026, September 16TH to 18TH, Niterói, RJ, Brasil. Sociedade Brasileira de Computação. **Accepted for publication** <button id="copyButton28" onclick="copyToClipboard28()">Copy BibTeX</button>
+[28] Nicholas Borges de Vasconcelos, Mel Bozzola, Adam Bleiel, Rigel P. Fernandes, Victor A. Azevedo Costa Santos, and Thiago Souza (2026). Ethical aspects of face recognition systems. In 2nd Latin American Ethics on Artificial Inteligence - LAAI-Ethics 2026, September 16TH to 18TH, Niterói, RJ, Brasil. Sociedade Brasileira de Computação. Available: [https://sol.sbc.org.br/index.php/laai-ethics/article/view/48022](https://sol.sbc.org.br/index.php/laai-ethics/article/view/48022){:target="_blank"} <button id="copyButton28" onclick="copyToClipboard28()">Copy BibTeX</button>
 
-[27] Enzo Tarrade, Mekki Ouhoud, Mel Bozzola, Rigel P. Fernandes, Thiago Souza, and Victor A. Azevedo Costa Santos (2026). Ethical Concerns in AI-Generated Virtual Influencer Marketing: Transparency, Trust, and Consumer Protection. In 2nd Latin American Ethics on Artificial Inteligence - LAAI-Ethics 2026, September 16TH to 18TH, Niterói, RJ, Brasil. Sociedade Brasileira de Computação. **Accepted for publication** <button id="copyButton27" onclick="copyToClipboard27()">Copy BibTeX</button>
+[27] Enzo Tarrade, Mekki Ouhoud, Mel Bozzola, Rigel P. Fernandes, Thiago Souza, and Victor A. Azevedo Costa Santos (2026). Ethical Concerns in AI-Generated Virtual Influencer Marketing: Transparency, Trust, and Consumer Protection. In 2nd Latin American Ethics on Artificial Inteligence - LAAI-Ethics 2026, September 16TH to 18TH, Niterói, RJ, Brasil. Sociedade Brasileira de Computação. Available: [https://sol.sbc.org.br/index.php/laai-ethics/article/view/48009](https://sol.sbc.org.br/index.php/laai-ethics/article/view/48009){:target="_blank"} <button id="copyButton27" onclick="copyToClipboard27()">Copy BibTeX</button>
 
 [26] Talita Vieira Ribeiro, Thiago Silva de Souza, and Rigel Procópio Fernandes, "Encenando Modelos de Processo de Software em Sala: Um Relato de Experiência com Alunos de Graduação," Cadernos do IME - Série Informática, vol. 52, 2026.  Available: [https://doi.org/10.12957/cadinf.2025.95289](https://doi.org/10.12957/cadinf.2025.95289){:target="_blank"} <button id="copyButton26" onclick="copyToClipboard26()">Copy BibTeX</button>
 
@@ -507,9 +507,10 @@ function copyToClipboard28() {
   series={LAAI-Ethics 2026},
   year={2026},
   month={sep.},
+  pages = {233--239},
   address={Niterói, RJ, Brazil},
   organization={Sociedade Brasileira de Computação},
-  note={Accepted for publication}
+  url={https://sol.sbc.org.br/index.php/laai-ethics/article/view/48022}
 }`;
 
   navigator.clipboard.writeText(bibtex).then(function() {
@@ -533,9 +534,10 @@ function copyToClipboard27() {
   series={LAAI-Ethics 2026},
   year={2026},
   month={sep.},
+  pages = {153--158},
   address={Niterói, RJ, Brazil},
   organization={Sociedade Brasileira de Computação},
-  note={Accepted for publication}
+  url = {https://sol.sbc.org.br/index.php/laai-ethics/article/view/48009}
 }`;
 
   navigator.clipboard.writeText(bibtex).then(function() {
