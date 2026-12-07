@@ -6,13 +6,7 @@ category: Bio
 layout: post
 ---
 
-[47] Rodrigues Matheus de Souza, Ighor de Souza Ribeiro, and Rigel P. Fernandes, "Comparing One-Stage Detectors for Maritime Target Detection on USVs," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton47" onclick="copyToClipboard47()">Copy BibTeX</button>
-
-[46] Kaio Alves, João Gabriel Tasca, Rigel P. Fernandes, and Alvaro Riz de Barros, "Vish: An LLM-Assisted Data Collection and Classification Architecture for Urban Infrastructure Problem Monitoring," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton46" onclick="copyToClipboard46()">Copy BibTeX</button>
-
-[45] Gabriel Maccachero Araujo, Yuri A. Melo, João P. N. Athademos, Rigel P. Fernandes, Clayton J. A. Silva, and Frederico Sauer, "SmartDose: An Intelligent IoT-Based Medication Dispenser," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton45" onclick="copyToClipboard45()">Copy BibTeX</button>
-
-[44] Giovanna Perrone, Julia Valente, Maria Eduarda Perpetuo, and Rigel Fernandes, "Mobile-Assisted Organoleptic Evaluation for Museum Preservation: On-Device Damage Detection in the Browser," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton44" onclick="copyToClipboard44()">Copy BibTeX</button>
+[44] Rodrigues Matheus de Souza, Ighor de Souza Ribeiro, and Rigel P. Fernandes, "Comparing One-Stage Detectors for Maritime Target Detection on USVs," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton44" onclick="copyToClipboard44()">Copy BibTeX</button>
 
 [43] Caio de Souza de Medeiros, Rigel P. Fernandes, and Julio Cesar Duarte, "Context Engineering for Long Horizon Agentic Coding Tasks," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton43" onclick="copyToClipboard43()">Copy BibTeX</button>
 
@@ -113,6 +107,29 @@ Rigel Procópio Fernandes, "Análise do movimento de alvos a partir de sinais ca
 Rigel Procópio Fernandes, "Análise de investimentos em projetos de tecnologia da informação e comunicação no setor público: uma abordagem baseada na apropriação de benefícios tangíveis e intangíveis", Dissertation (Master’s in Informatics) — Universidade Federal do Rio de Janeiro, Rio de Janeiro, RJ, Brazil, fevereiro 2014. [http://objdig.ufrj.br/15/teses/826853](http://objdig.ufrj.br/15/teses/826853.pdf){:target="_blank"} <button id="copyButtonDissertation2" onclick="copyToClipboardDissertation2()">Copy BibTeX</button>
 
 <script> 
+
+function copyToClipboard44() {
+  const bibtex =
+`@inproceedings{souza2027comparing,
+  author = {Souza, Rodrigues Matheus de and Ribeiro, Ighor de Souza and Fernandes, Rigel P.},
+  title = {Comparing One-Stage Detectors for Maritime Target Detection on USVs},
+  booktitle = {2027 International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA)},
+  location = {Rio de Janeiro, RJ, Brazil},
+  month = {February},
+  year = {2027},
+  organization = {IEEE}
+}`;
+
+  navigator.clipboard.writeText(bibtex).then(function() {
+    const copyButton44 = document.getElementById('copyButton44');
+    copyButton44.innerHTML = 'Copied BibTeX &#10004;';
+    setTimeout(function() {
+      copyButton44.innerText = 'Copy BibTeX';
+    }, 2000);
+  }, function() {
+    alert('Failed to copy text to clipboard.');
+  });
+}
 
 function copyToClipboard43() {
   const bibtex =
