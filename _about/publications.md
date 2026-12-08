@@ -6,7 +6,7 @@ category: Bio
 layout: post
 ---
 
-[44] Rodrigues Matheus de Souza, Ighor de Souza Ribeiro, and Rigel P. Fernandes, "Comparing One-Stage Detectors for Maritime Target Detection on USVs," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton44" onclick="copyToClipboard44()">Copy BibTeX</button>
+[44] Rodrigues Matheus de Souza, Ighor de Souza Ribeiro, Gabriel Matos Araujo, and Rigel P. Fernandes, "Comparing One-Stage Detectors for Maritime Target Detection on USVs," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton44" onclick="copyToClipboard44()">Copy BibTeX</button>
 
 [43] Caio de Souza de Medeiros, Rigel P. Fernandes, and Julio Cesar Duarte, "Context Engineering for Long Horizon Agentic Coding Tasks," in 2026 International Conference on Artificial Intelligence, Computer, Data Sciences and Applications (ACDSA), February 02ND - 04TH, Rio de Janeiro, RJ, Brazil, 2027. **Accepted for publication** <button id="copyButton43" onclick="copyToClipboard43()">Copy BibTeX</button>
 
@@ -111,7 +111,7 @@ Rigel Procópio Fernandes, "Análise de investimentos em projetos de tecnologia 
 function copyToClipboard44() {
   const bibtex =
 `@inproceedings{souza2027comparing,
-  author = {Souza, Rodrigues Matheus de and Ribeiro, Ighor de Souza and Fernandes, Rigel P.},
+  author = {Souza, Rodrigues Matheus de and Ribeiro, Ighor de Souza and Araujo, Gabriel Matos and Fernandes, Rigel P.},
   title = {Comparing One-Stage Detectors for Maritime Target Detection on USVs},
   booktitle = {2027 International Conference on Artificial Intelligence, Computer, Data Sciences, and Applications (ACDSA)},
   location = {Rio de Janeiro, RJ, Brazil},
